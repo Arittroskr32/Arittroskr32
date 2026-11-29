@@ -55,6 +55,22 @@
 <table>
 	<tr>
 		<td align="center" width="220">
+			<a href="https://www.cve.org/CVERecord?id=CVE-2026-136173" target="_blank">
+				<img src="CVE-2026-136173.png" alt="CVE-2026-136173" width="200" />
+			</a>
+		</td>
+		<td>
+			<a href="https://www.cve.org/CVERecord?id=CVE-2026-136173" target="_blank"><b>CVE-2026-136173</b></a><br />
+			<b>Vaadin Icon 24.2 – 25.3 – Cross-Site Scripting via SVG loaded through src</b><br /><br />
+			<img src="https://img.shields.io/badge/CVSS%204.0-2.3%20LOW-blue" alt="CVSS 2.3 Low" />
+			<img src="https://img.shields.io/badge/CWE-79%20Cross--Site%20Scripting-blue" alt="CWE-79" />
+			<img src="https://img.shields.io/badge/Vendor-Vaadin-purple" alt="Vendor Vaadin" /><br /><br />
+			📅 Published: 2026-11-26 &nbsp;|&nbsp;
+			<a href="https://github.com/vaadin/web-components/pull/13398" target="_blank">Fix PR</a>
+		</td>
+	</tr>
+	<tr>
+		<td align="center" width="220">
 			<a href="https://www.cve.org/CVERecord?id=CVE-2026-122043" target="_blank">
 				<img src="CVE-2026-122043.png" alt="CVE-2026-122043" width="200" />
 			</a>
