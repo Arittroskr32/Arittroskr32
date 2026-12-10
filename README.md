@@ -55,6 +55,22 @@
 <table>
 	<tr>
 		<td align="center" width="220">
+			<a href="https://www.cve.org/CVERecord?id=CVE-2026-145349" target="_blank">
+				<img src="CVE-2026-145349.png" alt="CVE-2026-145349" width="200" />
+			</a>
+		</td>
+		<td>
+			<a href="https://www.cve.org/CVERecord?id=CVE-2026-145349" target="_blank"><b>CVE-2026-145349</b></a><br />
+			<b>pldebugger &lt; 1.11 – Missing Authorization on Debug-Session Attach (SQL Execution)</b><br /><br />
+			<img src="https://img.shields.io/badge/CVSS%204.0-7.7%20HIGH-red" alt="CVSS 7.7 High" />
+			<img src="https://img.shields.io/badge/CWE-862%20Missing%20Authorization-blue" alt="CWE-862" />
+			<img src="https://img.shields.io/badge/CNA-EnterpriseDB-purple" alt="CNA EnterpriseDB" /><br /><br />
+			📅 Published: 2026-12-08 &nbsp;|&nbsp;
+			<a href="https://www.enterprisedb.com/docs/security/advisories/cve2026145349/" target="_blank">Advisory</a>
+		</td>
+	</tr>
+	<tr>
+		<td align="center" width="220">
 			<a href="https://www.cve.org/CVERecord?id=CVE-2026-122043" target="_blank">
 				<img src="CVE-2026-122043.png" alt="CVE-2026-122043" width="200" />
 			</a>
